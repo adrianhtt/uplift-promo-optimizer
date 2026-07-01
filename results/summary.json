@@ -1,0 +1,79 @@
+{
+  "learners": {
+    "S-learner": {
+      "pehe": 0.28998873657357077,
+      "ate_hat": -0.14902925491333008,
+      "qini_empirical": 0.1349,
+      "qini_true": 0.0251
+    },
+    "T-learner": {
+      "pehe": 0.35393837500840125,
+      "ate_hat": -0.15850584208965302,
+      "qini_empirical": 0.1331,
+      "qini_true": 0.0225
+    },
+    "X-learner": {
+      "pehe": 0.3314385319280408,
+      "ate_hat": -0.14974119122715,
+      "qini_empirical": 0.129,
+      "qini_true": 0.0236
+    },
+    "DR-learner": {
+      "pehe": 0.4206588514289614,
+      "ate_hat": -0.15963931381702423,
+      "qini_empirical": 0.1282,
+      "qini_true": 0.0198
+    }
+  },
+  "ate_bias": {
+    "naive_ate": -0.4097097135789108,
+    "true_ate": 0.046205023667234016
+  },
+  "allocation": {
+    "Treat-none": {
+      "true_profit": 0.0,
+      "spend": 0.0,
+      "pct_of_oracle": 0.0,
+      "solve_ms": 0.0
+    },
+    "Treat-all ($10)": {
+      "true_profit": -17562.08,
+      "spend": 22168.71,
+      "pct_of_oracle": -877.0,
+      "solve_ms": 0.0
+    },
+    "Random targeting": {
+      "true_profit": -8830.98,
+      "spend": 11296.33,
+      "pct_of_oracle": -441.0,
+      "solve_ms": 0.1
+    },
+    "Response-model targeting": {
+      "true_profit": -3716.74,
+      "spend": 5336.26,
+      "pct_of_oracle": -185.6,
+      "solve_ms": 0.7
+    },
+    "Greedy (uplift-ranked)": {
+      "true_profit": -516.49,
+      "spend": 5098.88,
+      "pct_of_oracle": -25.8,
+      "solve_ms": 30.2
+    },
+    "MILP (OR-Tools)": {
+      "true_profit": 1570.32,
+      "spend": 1792.38,
+      "pct_of_oracle": 78.4,
+      "solve_ms": 296.9
+    },
+    "Oracle MILP (true pi)": {
+      "true_profit": 2002.43,
+      "spend": 2413.72,
+      "pct_of_oracle": 100.0,
+      "solve_ms": 293.2
+    }
+  },
+  "budget_frac": 0.3,
+  "milp_vs_greedy_pct": 404.0368642180875,
+  "runtime_s": 11.701488971710205
+}
